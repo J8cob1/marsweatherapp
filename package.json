@@ -10,13 +10,13 @@
   "dependencies": {
     "chart.js": "^3.7.0",
     "moment-timezone": "^0.5.34",
-    "next": "^12.0.7",
+    "next": "^12.3.7",
     "react": "^17.0.2",
     "react-chartjs-2": "^4.0.0",
     "react-dom": "^17.0.2",
     "serialize-javascript": "^6.0.0"
   },
   "devDependencies": {
-    "node-fetch": "^3.1.0"
+    "node-fetch": "^3.3.2"
   }
 }
